@@ -1,0 +1,8 @@
+.venv/
+.env
+logs/
+.inspect/
+.inspect-cache/
+.inspect-data/
+__pycache__/
+*.py[cod]

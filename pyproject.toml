@@ -1,0 +1,9 @@
+[project]
+name = "petri-local"
+version = "0.1.0"
+description = "Local Inspect Petri setup"
+requires-python = ">=3.12"
+dependencies = [
+    "inspect-petri==3.0.9",
+    "openai>=2.0.0",
+]
